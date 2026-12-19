@@ -2,7 +2,7 @@
 
 A chronological list of open and upcoming calls for talks, workshops, training and other sessions at hacker and information security conferences.
 
-**Last checked December 14, 2026.** 63 open calls with deadlines, 3 open calls without a verified closing day and 9 upcoming calls.
+**Last deadline rollover December 19, 2026; last full check December 14, 2026.** 60 listed open calls with deadlines, 3 open calls without a verified closing day and 9 upcoming calls.
 
 Each row links to the organizer or submission platform. Separate calls for the same conference can have different deadlines. Times use the organizer’s or submission platform’s time zone. Where the two disagree, aim for the earlier cutoff.
 
@@ -36,9 +36,6 @@ Grouped by closing month and ordered by deadline date. Check the time zone befor
 
 | Conference | Conference Dates | CFP Dates | What They're Looking For | Link |
 | --- | --- | --- | --- | --- |
-| TechMentor & Cybersecurity Live! 2027 | August 9–13, 2027 | October 27–December 14, 2026 at 11:59 PM PST | Practical sessions for IT and security teams on identity, endpoint protection, detection, incident response and recovery. Choose a 20-minute talk, 75-minute breakout, workshop or hands-on lab. | [CFP](https://sessionize.com/TMCLMSHQ27) |
-| HackCon #22 | February 17–18, 2027 (preHackCon February 15–16) | By December 15, 2026 | Share security knowledge with the Norwegian security community in Oslo. The organizers accept proposals by email and encourage early submissions. | [Email instructions](https://hackcon.org/om-oss-info-cfp/cfp-call-for-paper) |
-| SunSecCon 2027 | April 1–2, 2027 | December 15, 2026 at **11:59 PM UTC** (3:59 PM PST) [^sunsec] | Cross-disciplinary talks and workshops on cloud, application and corporate security. Show how an incident unfolded across teams, how a fix worked or what a failed experiment taught you. | [CFP](https://cfp.pacifichackers.com/sunseccon-3/cfp) |
 | BSides San Diego 2027 | March 27, 2027 | October 1–December 20, 2026. Aim for **5 PM PST** [^sandiego] | First-time speakers get 20 minutes. Other options include 45-minute talks and 60- or 120-minute training sessions. Practical security lessons, including failures, are welcome. Limit two proposals. | [CFP](https://sessionize.com/bsides-san-diego-2027/) |
 | OWASP SnowFROC 2027 — training | March 24, 2027 | November 17–December 20, **2026** at 11:59 PM MST [^snow] | Full-day courses in Denver for beginners through experienced practitioners. Focus on practical skills students can apply to application security and related areas. | [Trainer CFP](https://sessionize.com/owasp-snowfroc-2027-cft/) |
 | BSidesJAX 2027 | February 19–20, 2027 | August 2026–December 21, 2026 | Technical talks, demos and workshops lasting 60–90 minutes. Show what broke and what you would change in hardware, cloud, supply chains or incident response. First-time speakers can request mentoring. | [CFP](https://www.bsidesjax.org/cfp/) |
@@ -178,6 +175,9 @@ Past calls are retained for reference in order of closing date.
 | BSides Idaho Falls 2027 | April 16–17, 2027 | October 4–December 4, 2026 (papers and workshops) | Information-security and cybersecurity talks and workshops supporting community education, collaboration, practical knowledge sharing, and career development. | [CFP](https://www.bsidesidahofalls.org/) |
 | BSides Dehradun 0x03 | April 3–4, 2027 | October 25–December 6, 2026 IST (UTC+05:30) | Firsthand research, incidents, failed controls, defensive engineering, useful public tools, and lessons tied to India and the region. Organizers welcome first-time speakers, clear technical depth, workshops, and practical accounts of what failed and how it was fixed. | [CFP](https://www.bsidesdehradun.com/cfp/) |
 | BSides Red Rocks 2027 | March 26, 2027 | October 19–December 11, 2026 at 5 PM MST | A broad call for talks, training, workshops, and community spaces covering security from privacy and cloud to hardware. Content can serve beginners or experienced practitioners. New material receives priority. Sessions must be presented in person. | [CFP](https://sessionize.com/bsides-red-rocks-2027/) |
+| TechMentor & Cybersecurity Live! 2027 | August 9–13, 2027 | October 27–December 14, 2026 at 11:59 PM PST | Practical sessions for IT and security teams on identity, endpoint protection, detection, incident response and recovery. Choose a 20-minute talk, 75-minute breakout, workshop or hands-on lab. | [CFP](https://sessionize.com/TMCLMSHQ27) |
+| HackCon #22 | February 17–18, 2027 (preHackCon February 15–16) | By December 15, 2026 | Share security knowledge with the Norwegian security community in Oslo. The organizers accept proposals by email and encourage early submissions. | [Email instructions](https://hackcon.org/om-oss-info-cfp/cfp-call-for-paper) |
+| SunSecCon 2027 | April 1–2, 2027 | December 15, 2026 at **11:59 PM UTC** (3:59 PM PST) [^sunsec] | Cross-disciplinary talks and workshops on cloud, application and corporate security. Show how an incident unfolded across teams, how a fix worked or what a failed experiment taught you. | [CFP](https://cfp.pacifichackers.com/sunseccon-3/cfp) |
 
 ---
 
